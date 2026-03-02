@@ -3,3 +3,6 @@ Artificiall Intelligence
 Banglore
 
 Varanasi
+
+hindi
+english
